@@ -1,4 +1,4 @@
-# Washing Machine Market Intelligence Dashboard | Power BI
+# Washing Machine Market Intelligence Dashboard|Power BI
 
 ## Project Overview
 
@@ -58,4 +58,5 @@ This dashboard enables:
 ## Author
 
 Aswin R Nair  
+
 PGDM – Big Data Analytics-Goa Institute Of Management
